@@ -8,7 +8,7 @@ var name = "Elvish"
 echo "Language: "$name
 
 # Function definition
-fn greet [person]{
+fn greet [person] {
   echo "Hello, "$person"!"
 }
 
