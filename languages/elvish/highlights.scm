@@ -27,6 +27,10 @@
   "fn" @keyword.function
   (identifier) @function)
 
+;; Parameter lists
+(parameter_list) @parameter
+(parameter_list "|" @punctuation.bracket)
+
 ;; Function calls and commands
 (command head: (identifier) @function.call)
 (command argument: (bareword) @parameter)
