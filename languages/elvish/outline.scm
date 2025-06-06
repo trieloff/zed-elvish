@@ -9,3 +9,6 @@
 
 (temporary_assignment
   (lhs (identifier) @name)) @item
+
+(import
+  (_) @name) @item
