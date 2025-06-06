@@ -27,6 +27,27 @@
   "fn" @keyword.function
   (identifier) @function)
 
+;; Function calls and commands
+(command head: (identifier) @function.call)
+(command argument: (bareword) @parameter)
+
+;; Special keywords
+((command head: (identifier) @keyword.return)
+ (#eq? @keyword.return "return"))
+
+;; Variable operations
+(temporary_assignment
+  "tmp" @keyword
+  (lhs (identifier) @variable))
+
+(variable_deletion
+  "del" @keyword
+  (identifier) @variable)
+
+;; Logical operators as keywords
+((command (identifier) @keyword.operator)
+ (#any-of? @keyword.operator "and" "or" "coalesce"))
+
 ;; Variable declarations and assignments
 (variable_declaration
   "var" @keyword
