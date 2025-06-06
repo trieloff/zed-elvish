@@ -26,3 +26,27 @@
 
 ;; Variables
 (variable (identifier) @variable)
+
+;; Built-in boolean and null constants
+((variable (identifier) @boolean)
+ (#any-of? @boolean "true" "false"))
+
+((variable (identifier) @constant.builtin)
+ (#any-of? @constant.builtin "nil" "ok"))
+
+;; Basic operators
+"=" @operator
+(pipeline "|" @operator)
+
+;; Arithmetic and comparison operators  
+((command head: _ @operator)
+ (#any-of? @operator
+  "+" "-" "*" "/" "%" 
+  "==" "!=" ">" "<" ">=" "<="))
+
+;; Special punctuation
+["$" "@"] @punctuation.special
+
+;; Brackets and delimiters
+["(" ")" "[" "]" "{" "}"] @punctuation.bracket
+";" @punctuation.delimiter
