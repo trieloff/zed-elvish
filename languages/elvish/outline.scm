@@ -12,3 +12,11 @@
 
 (import
   (_) @name) @item
+
+(variable_declaration
+  (lhs (identifier) @name)
+  (rhs (lambda))) @item
+
+(variable_assignment
+  (lhs (identifier) @name)
+  (rhs (lambda))) @item
