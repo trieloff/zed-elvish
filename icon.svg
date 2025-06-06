@@ -1,0 +1,46 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shellGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="promptGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#81C784;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Terminal background -->
+  <rect x="8" y="16" width="112" height="96" rx="8" ry="8" fill="#1e1e1e" stroke="#4CAF50" stroke-width="2"/>
+  
+  <!-- Terminal header -->
+  <rect x="8" y="16" width="112" height="20" rx="8" ry="8" fill="url(#shellGradient)"/>
+  <rect x="8" y="28" width="112" height="8" fill="url(#shellGradient)"/>
+  
+  <!-- Terminal dots -->
+  <circle cx="20" cy="26" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="30" cy="26" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="40" cy="26" r="2" fill="#fff" opacity="0.8"/>
+  
+  <!-- Elvish prompt symbol (~) -->
+  <text x="20" y="55" font-family="Monaco, Consolas, monospace" font-size="16" fill="url(#promptGradient)" font-weight="bold">~</text>
+  
+  <!-- Command text -->
+  <text x="32" y="55" font-family="Monaco, Consolas, monospace" font-size="12" fill="#81C784">echo</text>
+  <text x="65" y="55" font-family="Monaco, Consolas, monospace" font-size="12" fill="#A5D6A7">"Hello Elvish"</text>
+  
+  <!-- Pipeline symbol -->
+  <text x="20" y="75" font-family="Monaco, Consolas, monospace" font-size="14" fill="#4CAF50" font-weight="bold">|</text>
+  
+  <!-- Second command -->
+  <text x="32" y="75" font-family="Monaco, Consolas, monospace" font-size="12" fill="#81C784">put</text>
+  <text x="58" y="75" font-family="Monaco, Consolas, monospace" font-size="12" fill="#A5D6A7">$_</text>
+  
+  <!-- Cursor -->
+  <rect x="75" y="68" width="2" height="12" fill="#4CAF50">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Elvish logo accent - stylized 'E' -->
+  <path d="M95 45 L95 85 L105 85 M95 55 L102 55 M95 75 L102 75" stroke="#4CAF50" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

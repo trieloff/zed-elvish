@@ -3,8 +3,13 @@ name = "Elvish"
 version = "0.1.0"
 schema_version = 1
 authors = ["Lars Trieloff <lars@trieloff.net>"]
-description = "Language support for the Elvish shell with syntax highlighting, bracket matching, and code structure"
+description = "Comprehensive language support for Elvish shell scripting - syntax highlighting, intelligent indentation, code structure, bracket matching, and file outline for .elv files"
 repository = "https://github.com/trieloff/zed-elvish"
+homepage = "https://elv.sh"
+keywords = ["shell", "scripting", "elvish", "unix", "terminal", "language", "tree-sitter", "syntax-highlighting"]
+categories = ["programming-languages", "shell-scripting"]
+license = "MIT"
+icon = "icon.svg"
 
 [grammars.elvish]
 repository = "https://github.com/elves/tree-sitter-elvish"
