@@ -78,6 +78,9 @@
   "==" "!=" ">" "<" ">=" "<="
   "s<" "<=s" "==s" "!=s" ">s" ">=s"))
 
+;; Wildcards and globbing
+(wildcard ["*" "**" "?"] @string.special)
+
 ;; Special punctuation
 ["$" "@"] @punctuation.special
 
