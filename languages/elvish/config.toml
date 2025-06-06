@@ -1,6 +1,7 @@
 name = "Elvish"
 grammar = "elvish"
 path_suffixes = ["elv"]
+first_line_pattern = "^#!.*\\b(elvish)\\b"
 line_comments = ["# "]
 autoclose_before = ";:.,=}])>` \n\t\""
 brackets = [
