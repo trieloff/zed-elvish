@@ -20,3 +20,12 @@
 (variable_assignment
   (lhs (identifier) @name)
   (rhs (lambda))) @item
+
+(if) @item
+
+(while) @item
+
+(for
+  var: (identifier) @name) @item
+
+(try) @item
