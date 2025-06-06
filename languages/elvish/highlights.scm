@@ -60,6 +60,10 @@
 ;; Variables
 (variable (identifier) @variable)
 
+;; Function variables (ending with ~)
+((variable (identifier) @function)
+ (#match? @function ".+\\~$"))
+
 ;; Built-in boolean and null constants
 ((variable (identifier) @boolean)
  (#any-of? @boolean "true" "false"))
