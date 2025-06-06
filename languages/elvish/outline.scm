@@ -29,6 +29,3 @@
   var: (identifier) @name) @item
 
 (try) @item
-
-((comment) @item
- (#match? @item "^#\\s*(TODO|FIXME|NOTE|BUG|HACK|XXX)"))
