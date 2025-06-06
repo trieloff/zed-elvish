@@ -65,7 +65,10 @@
  (#any-of? @boolean "true" "false"))
 
 ((variable (identifier) @constant.builtin)
- (#any-of? @constant.builtin "nil" "ok"))
+ (#any-of? @constant.builtin 
+  "nil" "ok" "_" "args" "pid" "pwd" "version" "buildinfo" 
+  "paths" "after-chdir" "before-chdir" "notify-bg-job-success" 
+  "num-bg-jobs" "value-out-indicator"))
 
 ;; Basic operators
 "=" @operator
