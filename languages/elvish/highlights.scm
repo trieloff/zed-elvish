@@ -8,7 +8,19 @@
 (if (else "else" @keyword.conditional))
 
 (while "while" @keyword.repeat)
+(while (else "else" @keyword.repeat))
 (for "for" @keyword.repeat)
+(for (else "else" @keyword.repeat))
+
+;; Exception handling
+(try "try" @keyword.exception)
+(try (catch "catch" @keyword.exception))
+(try (else "else" @keyword.exception))
+(try (finally "finally" @keyword.exception))
+
+;; Import statements
+(import "use" @keyword.import)
+(import (bareword) @string.special)
 
 ;; Function definitions
 (function_definition
