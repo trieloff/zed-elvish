@@ -26,6 +26,17 @@ var phone_regex = '/^\+?[1-9]\d{1,14}$/'
 var url_regex = '/^https?:\/\/(www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()@:%_\+.~#?&//=]*)$/i'
 echo "Email regex: "$email_regex
 
+# Shell command injection test
+var list_files = 'ls -la /home'
+var find_files = 'find . -name "*.elv" -type f'
+var git_status = 'git status --porcelain'
+echo "Command: "$list_files
+
+# URL injection test
+var api_url = 'https://api.github.com/repos/zed-industries/zed'
+var docs_url = 'https://zed.dev/docs/extensions/languages'
+echo "API URL: "$api_url
+
 # Conditional
 if $true {
   echo "Extension is working!"
