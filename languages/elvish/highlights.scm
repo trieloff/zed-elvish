@@ -75,7 +75,8 @@
 ((command head: _ @operator)
  (#any-of? @operator
   "+" "-" "*" "/" "%" 
-  "==" "!=" ">" "<" ">=" "<="))
+  "==" "!=" ">" "<" ">=" "<="
+  "s<" "<=s" "==s" "!=s" ">s" ">=s"))
 
 ;; Special punctuation
 ["$" "@"] @punctuation.special
