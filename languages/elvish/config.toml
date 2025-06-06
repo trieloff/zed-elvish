@@ -1,0 +1,4 @@
+name = "Elvish"
+grammar = "elvish"
+path_suffixes = ["elv"]
+line_comments = ["# "]

@@ -1,0 +1,28 @@
+# Rust/Cargo
+target/
+Cargo.lock
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Node modules (if any)
+node_modules/
+
+# Build artifacts
+*.wasm
+
+# Generated grammar files (created by Zed)
+grammars/

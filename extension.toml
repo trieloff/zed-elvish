@@ -1,0 +1,11 @@
+id = "elvish"
+name = "Elvish"
+version = "0.1.0"
+schema_version = 1
+authors = ["Lars Trieloff <lars@trieloff.net>"]
+description = "Language support for the Elvish shell with syntax highlighting, bracket matching, and code structure"
+repository = "https://github.com/trieloff/zed-elvish"
+
+[grammars.elvish]
+repository = "https://github.com/elves/tree-sitter-elvish"
+rev = "5e7210d945425b77f82cbaebc5af4dd3e1ad40f5"
