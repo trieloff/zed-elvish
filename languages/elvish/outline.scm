@@ -3,3 +3,9 @@
 
 (variable_declaration
   (lhs (identifier) @name)) @item
+
+(variable_assignment
+  (lhs (identifier) @name)) @item
+
+(temporary_assignment
+  (lhs (identifier) @name)) @item
