@@ -1,5 +1,7 @@
 # Elvish Language Extension for Zed
 
+![A sea shell with pointed elf ears](https://raw.githubusercontent.com/trieloff/zed-elvish/main/docs/hero.webp)
+
 This extension adds support for the [Elvish shell](https://elv.sh/) programming language to the [Zed editor](https://zed.dev/).
 
 ## Features
